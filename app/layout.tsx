@@ -13,6 +13,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
       <body className="font-sans min-h-screen">
         <Nav />
         {children}
+        <footer className="border-t border-stone-200">
+          <div className="mx-auto max-w-7xl px-4 py-4 text-sm sm:px-6">
+            <a href="https://mastercard-gateway-demo-hub.vercel.app" className="text-teal-700 hover:text-teal-900 hover:underline">
+              ← Back to Demo Hub
+            </a>
+          </div>
+        </footer>
       </body>
     </html>
   );
